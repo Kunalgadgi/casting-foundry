@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+recursive-include casting_foundry *.py *.json *.js *.css
+recursive-include casting_foundry *.html *.md
+global-exclude *.pyc
+global-exclude __pycache__
