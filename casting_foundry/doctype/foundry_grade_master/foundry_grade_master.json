@@ -1,0 +1,79 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Grade Master",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "grade_name",
+   "fieldtype": "Data",
+   "label": "Grade Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "raw_material_item",
+   "fieldtype": "Link",
+   "label": "Raw Material Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "standard_spec",
+   "fieldtype": "Small Text",
+   "label": "Standard Spec"
+  }
+ ],
+ "field_order": [
+  "grade_name",
+  "raw_material_item",
+  "standard_spec"
+ ],
+ "autoname": "field:grade_name",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

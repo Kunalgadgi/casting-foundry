@@ -1,0 +1,59 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Plan Material",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 1,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 0,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "raw_material_item",
+   "fieldtype": "Link",
+   "label": "Raw Material Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "required_kg",
+   "fieldtype": "Float",
+   "label": "Required Kg",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company_stock_kg",
+   "fieldtype": "Float",
+   "label": "Company Stock Kg"
+  },
+  {
+   "fieldname": "customer_stock_kg",
+   "fieldtype": "Float",
+   "label": "Customer Stock Kg"
+  },
+  {
+   "fieldname": "shortfall_kg",
+   "fieldtype": "Float",
+   "label": "Shortfall Kg",
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "grade",
+  "raw_material_item",
+  "required_kg",
+  "company_stock_kg",
+  "customer_stock_kg",
+  "shortfall_kg"
+ ],
+ "permissions": []
+}

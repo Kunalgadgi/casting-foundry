@@ -1,0 +1,208 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Scrap Disposition",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 1,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "production_allocation",
+   "fieldtype": "Link",
+   "label": "Production Allocation",
+   "options": "Foundry Production Allocation",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "production_ref",
+   "fieldtype": "Data",
+   "label": "Production Ref",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "mould",
+   "fieldtype": "Link",
+   "label": "Mould",
+   "options": "Foundry Mould",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "source_heat",
+   "fieldtype": "Link",
+   "label": "Source Heat",
+   "options": "Foundry Heat"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fieldname": "defect",
+   "fieldtype": "Data",
+   "label": "Defect",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "label": "Qty",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "weight_kg",
+   "fieldtype": "Float",
+   "label": "Weight Kg",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "decision",
+   "fieldtype": "Select",
+   "label": "Decision",
+   "options": "\nReusable for Remelting\nNon-Reusable / Disposal",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason"
+  },
+  {
+   "fieldname": "approval_status",
+   "fieldtype": "Select",
+   "label": "Approval Status",
+   "options": "Pending\nApproved\nRejected",
+   "default": "Pending",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User"
+  },
+  {
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "label": "Approved On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "authorization_ref",
+   "fieldtype": "Data",
+   "label": "Authorization Ref"
+  },
+  {
+   "fieldname": "disposal_party",
+   "fieldtype": "Data",
+   "label": "Disposal Party"
+  },
+  {
+   "fieldname": "disposal_date",
+   "fieldtype": "Date",
+   "label": "Disposal Date"
+  },
+  {
+   "fieldname": "scrap_batch",
+   "fieldtype": "Link",
+   "label": "Scrap Batch",
+   "options": "Foundry Scrap Batch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "label": "Stock Entry",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "options": "Foundry Scrap Disposition",
+   "read_only": 1,
+   "hidden": 1
+  }
+ ],
+ "field_order": [
+  "production_allocation",
+  "production_ref",
+  "mould",
+  "source_heat",
+  "item_code",
+  "defect",
+  "qty",
+  "weight_kg",
+  "decision",
+  "reason",
+  "approval_status",
+  "approved_by",
+  "approved_on",
+  "authorization_ref",
+  "disposal_party",
+  "disposal_date",
+  "scrap_batch",
+  "stock_entry",
+  "amended_from"
+ ],
+ "autoname": "FSD-.YYYY.-.#####",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 0,
+   "amend": 0
+  }
+ ]
+}

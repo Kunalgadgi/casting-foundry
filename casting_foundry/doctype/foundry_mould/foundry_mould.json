@@ -1,0 +1,267 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Mould",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "production_allocation",
+   "fieldtype": "Link",
+   "label": "Production Allocation",
+   "options": "Foundry Production Allocation",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "production_ref",
+   "fieldtype": "Data",
+   "label": "Production Ref",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "set_id",
+   "fieldtype": "Data",
+   "label": "Set Id",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "moulding_type",
+   "fieldtype": "Select",
+   "label": "Moulding Type",
+   "options": "Machine\nManual",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "pcs",
+   "fieldtype": "Int",
+   "label": "Pcs",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nMoulded\nPoured\nKnocked Out\nFettled\nPassed\nRework\nRejected",
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "max_stage",
+   "fieldtype": "Int",
+   "label": "Max Stage",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Link",
+   "label": "Operator",
+   "options": "Employee",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Link",
+   "label": "Machine",
+   "options": "Workstation",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "sec_12",
+   "fieldtype": "Section Break",
+   "label": "Weights"
+  },
+  {
+   "fieldname": "standard_weight",
+   "fieldtype": "Float",
+   "label": "Standard Weight",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tolerance_pct",
+   "fieldtype": "Float",
+   "label": "Tolerance Pct",
+   "read_only": 1
+  },
+  {
+   "fieldname": "weight_revision",
+   "fieldtype": "Int",
+   "label": "Weight Revision",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_weight",
+   "fieldtype": "Float",
+   "label": "Actual Weight"
+  },
+  {
+   "fieldname": "weight_deviation_pct",
+   "fieldtype": "Float",
+   "label": "Weight Deviation Pct",
+   "read_only": 1
+  },
+  {
+   "fieldname": "weight_status",
+   "fieldtype": "Data",
+   "label": "Weight Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "weight_override_by",
+   "fieldtype": "Link",
+   "label": "Weight Override By",
+   "options": "User"
+  },
+  {
+   "fieldname": "metal_kg",
+   "fieldtype": "Float",
+   "label": "Metal Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_21",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "fieldname": "good_pcs",
+   "fieldtype": "Int",
+   "label": "Good Pcs"
+  },
+  {
+   "fieldname": "rejected_pcs",
+   "fieldtype": "Int",
+   "label": "Rejected Pcs"
+  },
+  {
+   "fieldname": "good_kg",
+   "fieldtype": "Float",
+   "label": "Good Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejection_kg",
+   "fieldtype": "Float",
+   "label": "Rejection Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejection_reason",
+   "fieldtype": "Data",
+   "label": "Rejection Reason"
+  },
+  {
+   "fieldname": "sand_recovered",
+   "fieldtype": "Check",
+   "label": "Sand Recovered"
+  },
+  {
+   "fieldname": "rework_count",
+   "fieldtype": "Int",
+   "label": "Rework Count",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "production_allocation",
+  "production_ref",
+  "set_id",
+  "item_code",
+  "moulding_type",
+  "pcs",
+  "status",
+  "max_stage",
+  "operator",
+  "machine",
+  "start_time",
+  "end_time",
+  "sec_12",
+  "standard_weight",
+  "tolerance_pct",
+  "weight_revision",
+  "actual_weight",
+  "weight_deviation_pct",
+  "weight_status",
+  "weight_override_by",
+  "metal_kg",
+  "sec_21",
+  "good_pcs",
+  "rejected_pcs",
+  "good_kg",
+  "rejection_kg",
+  "rejection_reason",
+  "sand_recovered",
+  "rework_count"
+ ],
+ "autoname": "FMD-.YYYY.-.######",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

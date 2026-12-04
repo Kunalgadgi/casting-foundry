@@ -1,0 +1,126 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Settings",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 1,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "scrap_warehouse",
+   "fieldtype": "Link",
+   "label": "Scrap Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "rejection_warehouse",
+   "fieldtype": "Link",
+   "label": "Rejection Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "fg_warehouse",
+   "fieldtype": "Link",
+   "label": "Fg Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "scrap_item",
+   "fieldtype": "Link",
+   "label": "Scrap Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "disposal_expense_account",
+   "fieldtype": "Link",
+   "label": "Disposal Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "track_rejection_stock",
+   "fieldtype": "Check",
+   "label": "Track Rejection Stock",
+   "default": "0"
+  },
+  {
+   "fieldname": "default_charge_kg",
+   "fieldtype": "Float",
+   "label": "Default Charge Kg",
+   "default": "1000"
+  },
+  {
+   "fieldname": "default_yield_pct",
+   "fieldtype": "Float",
+   "label": "Default Yield Pct",
+   "default": "65"
+  },
+  {
+   "fieldname": "unaccounted_tolerance_pct",
+   "fieldtype": "Float",
+   "label": "Unaccounted Tolerance Pct",
+   "default": "2"
+  }
+ ],
+ "field_order": [
+  "company",
+  "scrap_warehouse",
+  "rejection_warehouse",
+  "fg_warehouse",
+  "scrap_item",
+  "disposal_expense_account",
+  "track_rejection_stock",
+  "default_charge_kg",
+  "default_yield_pct",
+  "unaccounted_tolerance_pct"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Plan Marking",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 1,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 0,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "set_master",
+   "fieldtype": "Link",
+   "label": "Set Master",
+   "options": "Foundry Set Master",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "set_id",
+   "fieldtype": "Data",
+   "label": "Set Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "marking",
+   "fieldtype": "Link",
+   "label": "Marking",
+   "options": "Foundry Marking Master",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "colour",
+   "fieldtype": "Data",
+   "label": "Colour",
+   "fetch_from": "marking.colour"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Foundry Grade Master"
+  },
+  {
+   "fieldname": "specification",
+   "fieldtype": "Small Text",
+   "label": "Specification"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "label": "Qty",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "unit_weight_kg",
+   "fieldtype": "Float",
+   "label": "Unit Weight Kg",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "mould_weight_kg",
+   "fieldtype": "Float",
+   "label": "Mould Weight Kg"
+  },
+  {
+   "fieldname": "moulding_type",
+   "fieldtype": "Select",
+   "label": "Moulding Type",
+   "options": "Machine\nManual",
+   "default": "Machine",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allocation_id",
+   "fieldtype": "Data",
+   "label": "Allocation Id",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "set_master",
+  "set_id",
+  "marking",
+  "colour",
+  "item_code",
+  "grade",
+  "specification",
+  "qty",
+  "rate",
+  "unit_weight_kg",
+  "mould_weight_kg",
+  "moulding_type",
+  "allocation_id"
+ ],
+ "permissions": []
+}

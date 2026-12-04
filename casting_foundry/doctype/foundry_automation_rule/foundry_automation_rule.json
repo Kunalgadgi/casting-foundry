@@ -1,0 +1,146 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Automation Rule",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "rule_name",
+   "fieldtype": "Data",
+   "label": "Rule Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "process",
+   "fieldtype": "Select",
+   "label": "Process",
+   "options": "Document Creation\nStock Movement\nQC Creation\nQC Approval\nStage Completion\nQuantity Reconciliation\nRejection Classification\nRework\nRemelting\nFG Release\nDispatch Eligibility\nLabour Settlement\nCosting",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "trigger_doctype",
+   "fieldtype": "Link",
+   "label": "Trigger Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "trigger_event",
+   "fieldtype": "Data",
+   "label": "Trigger Event"
+  },
+  {
+   "fieldname": "action",
+   "fieldtype": "Small Text",
+   "label": "Action"
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "auto_generate",
+   "fieldtype": "Check",
+   "label": "Auto Generate",
+   "default": "1"
+  },
+  {
+   "fieldname": "requires_user_confirmation",
+   "fieldtype": "Check",
+   "label": "Requires User Confirmation"
+  },
+  {
+   "fieldname": "requires_approval_role",
+   "fieldtype": "Link",
+   "label": "Requires Approval Role",
+   "options": "Role"
+  },
+  {
+   "fieldname": "exception_handling",
+   "fieldtype": "Select",
+   "label": "Exception Handling",
+   "options": "Block\nWarn\nNotify",
+   "default": "Block"
+  },
+  {
+   "fieldname": "implementation",
+   "fieldtype": "Select",
+   "label": "Implementation",
+   "options": "Active\nPlanned",
+   "default": "Active",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "parameters",
+   "fieldtype": "Code",
+   "label": "Parameters"
+  }
+ ],
+ "field_order": [
+  "rule_name",
+  "process",
+  "trigger_doctype",
+  "trigger_event",
+  "action",
+  "enabled",
+  "auto_generate",
+  "requires_user_confirmation",
+  "requires_approval_role",
+  "exception_handling",
+  "implementation",
+  "parameters"
+ ],
+ "autoname": "field:rule_name",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

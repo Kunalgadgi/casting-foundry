@@ -1,0 +1,221 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Production Allocation",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "production_plan",
+   "fieldtype": "Link",
+   "label": "Production Plan",
+   "options": "Foundry Order Plan",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "production_ref",
+   "fieldtype": "Data",
+   "label": "Production Ref",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "set_id",
+   "fieldtype": "Data",
+   "label": "Set Id",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "set_master",
+   "fieldtype": "Link",
+   "label": "Set Master",
+   "options": "Foundry Set Master"
+  },
+  {
+   "fieldname": "marking",
+   "fieldtype": "Link",
+   "label": "Marking",
+   "options": "Foundry Marking Master",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Foundry Grade Master"
+  },
+  {
+   "fieldname": "moulding_type",
+   "fieldtype": "Select",
+   "label": "Moulding Type",
+   "options": "Machine\nManual"
+  },
+  {
+   "fieldname": "planned_qty",
+   "fieldtype": "Int",
+   "label": "Planned Qty",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate"
+  },
+  {
+   "fieldname": "unit_weight_kg",
+   "fieldtype": "Float",
+   "label": "Unit Weight Kg"
+  },
+  {
+   "fieldname": "sec_11",
+   "fieldtype": "Section Break",
+   "label": "Progress"
+  },
+  {
+   "fieldname": "produced_qty",
+   "fieldtype": "Int",
+   "label": "Produced Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "good_qty",
+   "fieldtype": "Int",
+   "label": "Good Qty",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rejected_qty",
+   "fieldtype": "Int",
+   "label": "Rejected Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pending_qty",
+   "fieldtype": "Int",
+   "label": "Pending Qty",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "good_kg",
+   "fieldtype": "Float",
+   "label": "Good Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejection_kg",
+   "fieldtype": "Float",
+   "label": "Rejection Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fg_released_qty",
+   "fieldtype": "Int",
+   "label": "Fg Released Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Valuation Rate"
+  },
+  {
+   "fieldname": "dispatch_eligible",
+   "fieldtype": "Check",
+   "label": "Dispatch Eligible",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nIn Progress\nCompleted\nCancelled",
+   "read_only": 1,
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  }
+ ],
+ "field_order": [
+  "production_plan",
+  "production_ref",
+  "set_id",
+  "set_master",
+  "marking",
+  "item_code",
+  "grade",
+  "moulding_type",
+  "planned_qty",
+  "rate",
+  "unit_weight_kg",
+  "sec_11",
+  "produced_qty",
+  "good_qty",
+  "rejected_qty",
+  "pending_qty",
+  "good_kg",
+  "rejection_kg",
+  "fg_released_qty",
+  "valuation_rate",
+  "dispatch_eligible",
+  "status"
+ ],
+ "autoname": "FPA-.YYYY.-.#####",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Order Plan",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 1,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "fetch_from": "sales_order.customer"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "production_ref",
+   "fieldtype": "Data",
+   "label": "Production Ref",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nMaterial Shortfall\nIn Production\nCompleted\nCancelled",
+   "read_only": 1,
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sec_5",
+   "fieldtype": "Section Break",
+   "label": "Sets"
+  },
+  {
+   "fieldname": "sets",
+   "fieldtype": "Table",
+   "label": "Sets",
+   "options": "Foundry Plan Set",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_7",
+   "fieldtype": "Section Break",
+   "label": "Markings"
+  },
+  {
+   "fieldname": "markings",
+   "fieldtype": "Table",
+   "label": "Markings",
+   "options": "Foundry Plan Marking",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_9",
+   "fieldtype": "Section Break",
+   "label": "Material Requirement"
+  },
+  {
+   "fieldname": "materials",
+   "fieldtype": "Table",
+   "label": "Materials",
+   "options": "Foundry Plan Material",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "options": "Foundry Order Plan",
+   "read_only": 1,
+   "hidden": 1
+  }
+ ],
+ "field_order": [
+  "sales_order",
+  "customer",
+  "company",
+  "production_ref",
+  "status",
+  "sec_5",
+  "sets",
+  "sec_7",
+  "markings",
+  "sec_9",
+  "materials",
+  "amended_from"
+ ],
+ "autoname": "FOP-.YYYY.-.#####",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 0,
+   "amend": 0
+  }
+ ]
+}

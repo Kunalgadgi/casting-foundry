@@ -1,0 +1,222 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Heat",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "heat_date",
+   "fieldtype": "Date",
+   "label": "Heat Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "furnace",
+   "fieldtype": "Data",
+   "label": "Furnace"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Foundry Grade Master",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "planning_ref",
+   "fieldtype": "Data",
+   "label": "Planning Ref",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nCharging\nMelting\nTapped\nPoured\nClosed\nQC Failed\nCancelled",
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sec_6",
+   "fieldtype": "Section Break",
+   "label": "Charge Register"
+  },
+  {
+   "fieldname": "charges",
+   "fieldtype": "Table",
+   "label": "Charges",
+   "options": "Foundry Heat Charge"
+  },
+  {
+   "fieldname": "sec_8",
+   "fieldtype": "Section Break",
+   "label": "Weights"
+  },
+  {
+   "fieldname": "standard_charge_weight",
+   "fieldtype": "Float",
+   "label": "Standard Charge Weight"
+  },
+  {
+   "fieldname": "actual_charge_weight",
+   "fieldtype": "Float",
+   "label": "Actual Charge Weight",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "actual_molten_output",
+   "fieldtype": "Float",
+   "label": "Actual Molten Output",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "metal_loss",
+   "fieldtype": "Float",
+   "label": "Metal Loss",
+   "read_only": 1
+  },
+  {
+   "fieldname": "return_metal",
+   "fieldtype": "Float",
+   "label": "Return Metal"
+  },
+  {
+   "fieldname": "residual_metal",
+   "fieldtype": "Float",
+   "label": "Residual Metal"
+  },
+  {
+   "fieldname": "pouring_consumption",
+   "fieldtype": "Float",
+   "label": "Pouring Consumption",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "unaccounted_difference",
+   "fieldtype": "Float",
+   "label": "Unaccounted Difference",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "balance_kg",
+   "fieldtype": "Float",
+   "label": "Balance Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "variance_approved_by",
+   "fieldtype": "Link",
+   "label": "Variance Approved By",
+   "options": "User"
+  },
+  {
+   "fieldname": "test_bar_result",
+   "fieldtype": "Data",
+   "label": "Test Bar Result",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumption_posted",
+   "fieldtype": "Check",
+   "label": "Consumption Posted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "label": "Stock Entry",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "field_order": [
+  "heat_date",
+  "furnace",
+  "company",
+  "grade",
+  "planning_ref",
+  "status",
+  "sec_6",
+  "charges",
+  "sec_8",
+  "standard_charge_weight",
+  "actual_charge_weight",
+  "actual_molten_output",
+  "metal_loss",
+  "return_metal",
+  "residual_metal",
+  "pouring_consumption",
+  "unaccounted_difference",
+  "balance_kg",
+  "variance_approved_by",
+  "test_bar_result",
+  "consumption_posted",
+  "stock_entry",
+  "remarks"
+ ],
+ "autoname": "FHT-.YYYY.-.#####",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Stage Log",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "production_ref",
+   "fieldtype": "Data",
+   "label": "Production Ref",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "stage_code",
+   "fieldtype": "Data",
+   "label": "Stage Code",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "stage_name",
+   "fieldtype": "Data",
+   "label": "Stage Name",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Data",
+   "label": "Branch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nIn Progress\nCompleted\nBlocked",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "progress_pct",
+   "fieldtype": "Float",
+   "label": "Progress Pct",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "planned_pcs",
+   "fieldtype": "Int",
+   "label": "Planned Pcs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "completed_pcs",
+   "fieldtype": "Int",
+   "label": "Completed Pcs",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "pending_pcs",
+   "fieldtype": "Int",
+   "label": "Pending Pcs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejected_pcs",
+   "fieldtype": "Int",
+   "label": "Rejected Pcs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "good_kg",
+   "fieldtype": "Float",
+   "label": "Good Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejection_kg",
+   "fieldtype": "Float",
+   "label": "Rejection Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "heat_no",
+   "fieldtype": "Data",
+   "label": "Heat No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mould_no",
+   "fieldtype": "Data",
+   "label": "Mould No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Data",
+   "label": "Operator",
+   "read_only": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Data",
+   "label": "Machine",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qc_result",
+   "fieldtype": "Data",
+   "label": "Qc Result",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "list_doctype",
+   "fieldtype": "Data",
+   "label": "List Doctype",
+   "read_only": 1
+  },
+  {
+   "fieldname": "list_filters",
+   "fieldtype": "Code",
+   "label": "List Filters",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_status_change",
+   "fieldtype": "Datetime",
+   "label": "Last Status Change",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "production_ref",
+  "stage_code",
+  "stage_name",
+  "branch",
+  "status",
+  "progress_pct",
+  "planned_pcs",
+  "completed_pcs",
+  "pending_pcs",
+  "rejected_pcs",
+  "good_kg",
+  "rejection_kg",
+  "heat_no",
+  "mould_no",
+  "operator",
+  "machine",
+  "qc_result",
+  "start_time",
+  "end_time",
+  "list_doctype",
+  "list_filters",
+  "last_status_change"
+ ],
+ "autoname": "FSL-.#######",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0
+  }
+ ]
+}

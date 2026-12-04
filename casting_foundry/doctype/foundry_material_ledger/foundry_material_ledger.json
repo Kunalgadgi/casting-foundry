@@ -1,0 +1,161 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Material Ledger",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "ownership",
+   "fieldtype": "Select",
+   "label": "Ownership",
+   "options": "Company Owned\nCustomer Owned\nOther Approved Supply Source",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "material_item",
+   "fieldtype": "Link",
+   "label": "Material Item",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "material_batch",
+   "fieldtype": "Data",
+   "label": "Material Batch"
+  },
+  {
+   "fieldname": "order_plan",
+   "fieldtype": "Link",
+   "label": "Order Plan",
+   "options": "Foundry Order Plan",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "received_kg",
+   "fieldtype": "Float",
+   "label": "Received Kg",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "consumed_kg",
+   "fieldtype": "Float",
+   "label": "Consumed Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_kg",
+   "fieldtype": "Float",
+   "label": "Balance Kg",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_9",
+   "fieldtype": "Section Break",
+   "label": "Commercial"
+  },
+  {
+   "fieldname": "commercial_treatment",
+   "fieldtype": "Select",
+   "label": "Commercial Treatment",
+   "options": "No Adjustment\nCredit Note\nAdjust Against Invoice"
+  },
+  {
+   "fieldname": "credit_rate",
+   "fieldtype": "Currency",
+   "label": "Credit Rate"
+  },
+  {
+   "fieldname": "credited_kg",
+   "fieldtype": "Float",
+   "label": "Credited Kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_value",
+   "fieldtype": "Currency",
+   "label": "Credit Value",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "ownership",
+  "material_item",
+  "customer",
+  "supplier",
+  "material_batch",
+  "order_plan",
+  "received_kg",
+  "consumed_kg",
+  "balance_kg",
+  "sec_9",
+  "commercial_treatment",
+  "credit_rate",
+  "credited_kg",
+  "credit_value"
+ ],
+ "autoname": "FML-.YYYY.-.#####",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foundry User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0
+  }
+ ]
+}

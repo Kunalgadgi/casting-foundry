@@ -1,0 +1,77 @@
+{
+ "doctype": "DocType",
+ "name": "Foundry Heat Charge",
+ "module": "Casting Foundry",
+ "custom": 0,
+ "istable": 1,
+ "issingle": 0,
+ "is_submittable": 0,
+ "track_changes": 0,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "fields": [
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Select",
+   "label": "Source Type",
+   "options": "Company Owned\nCustomer Owned\nOther Approved Supply Source\nScrap Batch",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "weight_kg",
+   "fieldtype": "Float",
+   "label": "Weight Kg",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "material_ledger",
+   "fieldtype": "Link",
+   "label": "Material Ledger",
+   "options": "Foundry Material Ledger"
+  },
+  {
+   "fieldname": "scrap_batch",
+   "fieldtype": "Link",
+   "label": "Scrap Batch",
+   "options": "Foundry Scrap Batch"
+  },
+  {
+   "fieldname": "material_batch",
+   "fieldtype": "Data",
+   "label": "Material Batch"
+  },
+  {
+   "fieldname": "approved_source",
+   "fieldtype": "Data",
+   "label": "Approved Source"
+  }
+ ],
+ "field_order": [
+  "source_type",
+  "item",
+  "weight_kg",
+  "warehouse",
+  "material_ledger",
+  "scrap_batch",
+  "material_batch",
+  "approved_source"
+ ],
+ "permissions": []
+}
