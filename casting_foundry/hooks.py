@@ -27,11 +27,17 @@ app_license = "MIT"
 # desk_pages = ["casting_foundry.page.casting_foundry_page.casting_foundry_page"]
 
 # DocTypes
-# doc_events = {
-# 	"*": {
-# 		"on_update": ["casting_foundry.notifications.trigger_notification"]
-# 	}
-# }
+doc_events = {
+	"foundry_heat": {
+		"on_update": "casting_foundry.api.on_heat_update"
+	},
+	"foundry_plan_set": {
+		"on_update": "casting_foundry.api.on_plan_set_update"
+	},
+	"foundry_production_allocation": {
+		"on_update": "casting_foundry.api.on_production_allocation_update"
+	}
+}
 
 # Website Routes
 # website_route_rules = [
@@ -78,7 +84,11 @@ app_license = "MIT"
 # }
 
 # Modules
-# modules = []
+modules = [
+	"casting_foundry.doctype",
+	"casting_foundry.page",
+	"casting_foundry.report",
+]
 
 # Notification Config
 # notification_config = "casting_foundry.notifications.get_notification_config"
