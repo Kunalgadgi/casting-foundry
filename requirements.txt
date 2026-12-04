@@ -1,4 +1,1 @@
-# Frappe Framework
-frappe>=13.0.0
-
 # Additional dependencies can be added here

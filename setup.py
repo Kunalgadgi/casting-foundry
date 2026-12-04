@@ -10,6 +10,5 @@ setup(
 	zip_safe=False,
 	include_package_data=True,
 	install_requires=[
-		'frappe>=13.0.0',
 	]
 )
